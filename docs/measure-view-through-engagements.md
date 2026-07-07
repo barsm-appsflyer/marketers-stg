@@ -1,5 +1,5 @@
 ---
-title: "Measure view-through engagements"
+title: "Measure & Engage"
 excerpt: "A user who views an ad (impression) and subsequently installs the app, is attributed by view-through attribution."
 ---
 
