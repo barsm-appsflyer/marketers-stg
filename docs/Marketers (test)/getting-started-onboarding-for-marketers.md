@@ -11,11 +11,13 @@ metadata:
   ### At a glance
 
   Get everything set up to make the most of your AppsFlyer account. Understand the steps, timelines, and dependencies for getting your apps and your team on board.
+
+
 </Callout>
 
-{/* FLAG: Wistia video embed below. Will NOT survive paste — see flag notes. */}
-
-[Watch the video](https://fast.wistia.com/embed/medias/gamcb25kgu/swatch)
+<HTMLBlock>{`
+<iframe src="https://fast.wistia.net/embed/iframe/gamcb25kgu?seo=true&videoFoam=false" title="Getting started—Onboarding for marketers video" allow="autoplay; fullscreen" allowtransparency="true" frameborder="0" scrolling="no" class="wistia_embed" name="wistia_embed" msallowfullscreen width="640" height="360"></iframe>
+`}</HTMLBlock>
 
 ## Introduction
 
